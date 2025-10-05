@@ -5,12 +5,12 @@ from texture_manager import TextureManager
 from arch_texture_utils.resource_utils import uiPath
 from arch_texture_utils.qtutils import QComboBox, QTableWidgetItem, QDoubleSpinBox, userSelectedFile, IMAGE_FILES, showInfo
 
-from PySide2.QtWidgets import QGroupBox
-from PySide2.QtWidgets import QLineEdit
-from PySide2.QtWidgets import QPushButton
-from PySide2.QtWidgets import QFormLayout
-from PySide2.QtWidgets import QHBoxLayout
-from PySide2.QtWidgets import QWidget
+from PySide.QtWidgets import QGroupBox
+from PySide.QtWidgets import QLineEdit
+from PySide.QtWidgets import QPushButton
+from PySide.QtWidgets import QFormLayout
+from PySide.QtWidgets import QHBoxLayout
+from PySide.QtWidgets import QWidget
 
 
 MAT_NAME_REGEX = re.compile(r'.* \((.*)\)')
